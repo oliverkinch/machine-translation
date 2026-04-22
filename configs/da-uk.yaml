@@ -1,0 +1,41 @@
+# OPUS Danish-Ukrainian parallel corpora
+# Processing order: higher-quality sources first so dedup keeps better sentences.
+
+lang:
+  pair: da-uk
+  source_field: danish
+  target_field: ukrainian
+  source_ext: ".da"
+  target_ext: ".uk"
+  target_script_range: '\u0400-\u04FF'  # Cyrillic
+
+corpora:
+  - name: ELRC-5179-acts_Ukrainian
+    url: https://object.pouta.csc.fi/OPUS-ELRC-5179-acts_Ukrainian/v1/moses/da-uk.txt.zip
+    pairs: 129505
+    domain: legal
+
+  - name: WikiMatrix
+    url: https://object.pouta.csc.fi/OPUS-WikiMatrix/v1/moses/da-uk.txt.zip
+    pairs: 62967
+    domain: wikipedia
+
+  - name: ELRC-wikipedia_health
+    url: https://object.pouta.csc.fi/OPUS-ELRC-wikipedia_health/v1/moses/da-uk.txt.zip
+    pairs: 145
+    domain: health
+
+  - name: TED2020
+    url: https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/da-uk.txt.zip
+    pairs: 50912
+    domain: talks
+
+  - name: wikimedia
+    url: https://object.pouta.csc.fi/OPUS-wikimedia/v20230407/moses/da-uk.txt.zip
+    pairs: 318
+    domain: wikipedia
+
+  - name: NLLB
+    url: https://object.pouta.csc.fi/OPUS-NLLB/v1/moses/da-uk.txt.zip
+    pairs: 2498619
+    domain: web

@@ -1,0 +1,37 @@
+# OPUS Danish-Arabic parallel corpora
+# Note: OPUS stores this pair as ar-da (alphabetical), so zip files use ar-da ordering.
+# Processing order: higher-quality sources first so dedup keeps better sentences.
+
+lang:
+  pair: da-ar
+  source_field: danish
+  target_field: arabic
+  source_ext: ".da"
+  target_ext: ".ar"
+  target_script_range: '\u0600-\u06FF'  # Arabic
+
+corpora:
+  - name: WikiMatrix
+    url: https://object.pouta.csc.fi/OPUS-WikiMatrix/v1/moses/ar-da.txt.zip
+    pairs: 53022
+    domain: wikipedia
+
+  - name: TED2020
+    url: https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/ar-da.txt.zip
+    pairs: 71603
+    domain: talks
+
+  - name: ELRC-wikipedia_health
+    url: https://object.pouta.csc.fi/OPUS-ELRC-wikipedia_health/v1/moses/ar-da.txt.zip
+    pairs: 297
+    domain: health
+
+  - name: wikimedia
+    url: https://object.pouta.csc.fi/OPUS-wikimedia/v20230407/moses/ar-da.txt.zip
+    pairs: 84
+    domain: wikipedia
+
+  - name: NLLB
+    url: https://object.pouta.csc.fi/OPUS-NLLB/v1/moses/ar-da.txt.zip
+    pairs: 4483724
+    domain: web

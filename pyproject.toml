@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mt-da-uk"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=3.0",
+    "pyarrow>=16.0",
+    "pandas>=2.0",
+    "tqdm>=4.0",
+    "huggingface-hub>=0.24",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
